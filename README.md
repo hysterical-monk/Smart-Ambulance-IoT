@@ -1,66 +1,104 @@
-# Smart Ambulance System
+# 🚑 Smart Ambulance IoT System
 
-## Overview
+## 📌 Overview
+The **Smart Ambulance IoT System** is a major academic project designed to enhance **emergency medical response** by integrating **IoT-based patient monitoring**, **real-time data transmission**, and **web-based hospital dashboards**.  
+The system enables continuous monitoring of patient vitals during ambulance transit and allows hospitals to prepare in advance for incoming emergency cases.
 
-This project is a comprehensive smart ambulance system with role-based dashboards for admins, hospital staff, and ambulance drivers. It includes real-time monitoring, emergency response coordination, and fleet management.
+This project focuses on solving real-world challenges such as delayed response times, lack of real-time patient data, and poor coordination between ambulances and hospitals.
 
-## Technologies Used
+---
 
-### Backend (ambulance-backend)
-- Django 4.2.7
-- Django REST Framework 3.14.0
-- Django CORS Headers 4.3.1
-- Python Decouple 3.8
-- Pillow
-- Django Extensions 3.2.3
-- Requests 2.31.0
-- Twilio 8.10.0
-- SendGrid 6.10.0
-- Django REST Auth 0.9.5
-- Django Allauth 0.57.0
-- Celery 5.3.4
-- Redis 5.0.1
-- Python Dotenv 1.0.0
-- Cryptography 41.0.8
-- PyJWT 2.8.0
+## 🎯 Objectives
+- Enable **real-time monitoring** of patient vital signs during transit  
+- Provide **live data access** to hospitals before patient arrival  
+- Improve **coordination between paramedics and doctors**  
+- Design a **scalable and reliable system architecture** for emergency healthcare  
 
-### Frontend (ambulance-frontend)
-- React 19.1.1
-- React DOM 19.1.1
-- React Router DOM 7.8.1
-- Axios 1.11.0
-- Socket.io Client 4.8.1
-- Leaflet 1.9.4
-- React Leaflet 5.0.0
-- Lucide React 0.539.0
-- Chart.js 4.5.0
-- React Chartjs 2 5.3.0
-- React Scripts 5.0.1
-- Web Vitals 2.1.4
+---
 
-### Additional (Root)
-- Chart.js 4.5.0
-- React Chartjs 2 5.3.0
+## 🧠 System Architecture
+The system is divided into three core layers:
 
-## Commands
+### 1️⃣ Ambulance IoT Module
+- IoT sensors collect patient vitals such as:
+  - Heart rate & SpO₂  
+  - Body temperature  
+  - ECG signals  
+- A **NodeMCU (ESP8266)** processes sensor data and transmits it wirelessly.
 
-### Backend Setup and Run
-1. Navigate to backend directory: `cd ambulance-backend`
-2. Create virtual environment: `python -m venv venv`
-3. Activate virtual environment: `venv\Scripts\activate` (Windows) or `source venv/bin/activate` (Linux/Mac)
-4. Install dependencies: `pip install -r requirements.txt`
-5. Run migrations: `python manage.py migrate`
-6. Create demo users: `python manage.py create_demo_users`
-7. Run server: `python manage.py runserver`
+### 2️⃣ Backend Server
+- Built using **Django (Python)**  
+- Receives real-time sensor data via REST APIs  
+- Stores and processes patient data securely  
+- Triggers alerts when abnormal readings are detected  
 
-### Frontend Setup and Run
-1. Navigate to frontend directory: `cd ambulance-frontend`
-2. Install dependencies: `npm install`
-3. Start development server: `npm start` (runs on port 3001)
+### 3️⃣ Hospital Web Dashboard
+- Developed using **React (JavaScript)**  
+- Displays live patient vitals and alerts  
+- Allows medical staff to monitor patients before arrival  
 
-### Testing
-- Backend: `python manage.py test`
-- Frontend: `npm test`
+---
 
-### Building for Production
-- Frontend: `npm run build`
+## 🛠 Tech Stack
+
+### Hardware
+- NodeMCU (ESP8266)  
+- MAX30100 (Heart Rate & SpO₂ Sensor)  
+- DHT11 (Temperature Sensor)  
+- ECG Sensor  
+- OLED Display  
+
+### Software
+- **Backend:** Python, Django  
+- **Frontend:** React, JavaScript, HTML, CSS  
+- **IoT Programming:** Arduino IDE  
+- **Database & Cloud:** Firebase  
+- **Communication:** REST APIs  
+- **Version Control:** Git & GitHub  
+
+---
+
+## ⚙️ Key Features
+- Real-time patient vital monitoring  
+- Wireless data transmission from ambulance to hospital  
+- Web-based dashboard for live visualization  
+- Alert generation for critical conditions  
+- Modular and scalable system design  
+
+---
+
+## 🧪 Testing & Results
+- Sensor readings validated against standard medical devices  
+- Stable real-time data transfer with minimal latency  
+- Successful synchronization between IoT hardware, backend server, and frontend dashboard  
+- System remained reliable under continuous operation and network fluctuations  
+
+---
+
+## 👥 Team & Contribution
+This project was developed as a **team-based major academic project**.
+
+**My Contribution:**
+- Frontend integration and UI development  
+- Data handling and system coordination  
+- Project structuring and GitHub version control  
+- Supporting backend–frontend communication workflows  
+
+---
+
+## 🚀 Future Enhancements
+- Integration of **machine learning models** for risk prediction  
+- Advanced traffic signal coordination  
+- Cloud deployment for large-scale use  
+- Mobile application for doctors and paramedics  
+
+---
+
+## 🔗 Repository
+GitHub: https://github.com/hysterical-monk/Smart-Ambulance-IoT
+
+---
+
+## 🏁 Conclusion
+The Smart Ambulance IoT System demonstrates an **end-to-end real-world solution** combining **IoT, full stack development, and system design** to improve emergency healthcare services.  
+This project highlights practical problem-solving, teamwork, and scalable system implementation in a time-critical domain.
